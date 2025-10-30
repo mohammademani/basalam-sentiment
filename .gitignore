@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints
+.env
+venv/
+.env/
+data/*.csv
+!data/reviews_slim.csv
+models/*.zip 
